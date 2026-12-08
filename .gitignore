@@ -1,0 +1,11 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment & credentials
+.env
+*.env
+
+# Raw data
+data/raw/
